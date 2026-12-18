@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/HW-Sprint_2/static/css/main.70c5faa6.css",
-    "main.js": "/HW-Sprint_2/static/js/main.1d4e829b.js",
+    "main.css": "/HW-Sprint_2/static/css/main.0540c39f.css",
+    "main.js": "/HW-Sprint_2/static/js/main.d0635d39.js",
     "static/js/329.21ae5f7a.chunk.js": "/HW-Sprint_2/static/js/329.21ae5f7a.chunk.js",
     "static/media/avatar.png": "/HW-Sprint_2/static/media/avatar.d947cb9d0d13765666b6.png",
     "static/media/404.svg": "/HW-Sprint_2/static/media/404.dae7af4892f2a3abe805a174178919f2.svg",
@@ -10,12 +10,12 @@
     "static/media/checked.svg": "/HW-Sprint_2/static/media/checked.0b6a1bcf5d417ff0a947.svg",
     "index.html": "/HW-Sprint_2/index.html",
     "static/media/burger.svg": "/HW-Sprint_2/static/media/burger.e4e6b98e4ee0b2dfcd76d02a9eed2e34.svg",
-    "main.70c5faa6.css.map": "/HW-Sprint_2/static/css/main.70c5faa6.css.map",
-    "main.1d4e829b.js.map": "/HW-Sprint_2/static/js/main.1d4e829b.js.map",
+    "main.0540c39f.css.map": "/HW-Sprint_2/static/css/main.0540c39f.css.map",
+    "main.d0635d39.js.map": "/HW-Sprint_2/static/js/main.d0635d39.js.map",
     "329.21ae5f7a.chunk.js.map": "/HW-Sprint_2/static/js/329.21ae5f7a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.70c5faa6.css",
-    "static/js/main.1d4e829b.js"
+    "static/css/main.0540c39f.css",
+    "static/js/main.d0635d39.js"
   ]
 }
